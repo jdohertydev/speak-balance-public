@@ -1,0 +1,12 @@
+time_seconds,speaker
+0,None
+15,Teacher
+75,Student A
+105,Student B
+130,None
+160,Teacher
+240,Student C
+300,Teacher
+420,Student A
+500,None
+600,END
